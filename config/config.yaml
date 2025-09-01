@@ -1,0 +1,10 @@
+azure:
+  deployment_name: "gpt-35-turbo"
+  api_version: "2023-05-15"
+  temperature: 0.7
+  max_tokens: 2000
+
+test_generation:
+  framework: "unittest"
+  test_file_suffix: "_test"
+  prompt_template: "default"
